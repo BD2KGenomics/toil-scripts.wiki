@@ -1,0 +1,1 @@
+We have GRCh38 files at `s3://cgl-pipeline-inputs/variant_grch38`. These are a mirror of the 1000 Genomes files for aligning/variant calling against GRCh38.
